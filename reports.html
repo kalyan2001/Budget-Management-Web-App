@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Reports</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Expense Reports</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="add-expense.html">Add Expense</a></li>
+          <li><a href="budget.html">Budget Tracking</a></li>
+          <li><a href="reports.html" class="active">Reports</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section id="reports">
+        <h2>Expense Breakdown</h2>
+        <label for="filter-category">Filter by Category:</label>
+        <select id="filter-category">
+          <option value="all">All</option>
+          <option value="Food">Food</option>
+          <option value="Transport">Transport</option>
+          <option value="Shopping">Shopping</option>
+          <option value="Utilities">Utilities</option>
+        </select>
+
+        <label for="filter-date">Filter by Date:</label>
+        <input type="date" id="filter-date" />
+
+        <button id="apply-filters">Apply Filters</button>
+
+        <div id="chart-container">
+          <!-- Charts will be dynamically generated here -->
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Expense Tracker</p>
+    </footer>
+
+    <script src="script/reports.js"></script>
+  </body>
+</html>

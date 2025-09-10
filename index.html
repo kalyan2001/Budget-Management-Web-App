@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Expense Tracker</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Dashboard</a></li>
+          <li><a href="add-expense.html">Add Expense</a></li>
+          <li><a href="budget.html">Budget Tracking</a></li>
+          <li><a href="reports.html">Reports</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section id="dashboard">
+        <h2>Dashboard Overview</h2>
+        <p>Total Expenses: <span id="total-expenses">$0.00</span></p>
+        <p>Remaining Budget: <span id="remaining-budget">N/A</span></p>
+        <button onclick="window.location.href='add-expense.html'">
+          Add Expense
+        </button>
+        <button onclick="window.location.href='budget.html'">
+          View Budget
+        </button>
+        <button onclick="window.location.href='reports.html'">
+          View Reports
+        </button>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Expense Tracker</p>
+    </footer>
+
+    <script src="script/index.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Receipt Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Receipt Gallery</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="add-expense.html">Add Expense</a></li>
+          <li><a href="budget.html">Budget Tracking</a></li>
+          <li><a href="reports.html">Reports</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section id="gallery">
+        <h2>Upload & View Receipts</h2>
+
+        <div class="upload-area">
+          <div class="file-upload-container">
+            <label for="image-upload" class="upload-btn">📤 Choose File</label>
+            <input type="file" id="image-upload" accept="image/*" />
+          </div>
+          <p>or drag & drop files here</p>
+          <div id="drop-area">Drop files here</div>
+          <button id="clear-gallery">🗑 Clear Gallery</button>
+        </div>
+
+        <h3>Uploaded Receipts</h3>
+        <div id="image-gallery">
+          <!-- Uploaded images will be displayed here -->
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Expense Tracker</p>
+    </footer>
+
+    <script src="script/gallery.js" defer></script>
+  </body>
+</html>
